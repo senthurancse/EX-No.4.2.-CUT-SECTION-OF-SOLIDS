@@ -1,5 +1,5 @@
 # EX No.4.2. CUT SECTION OF SOLIDS
-## DATE:
+## DATE:20-11-2026
 
 ## AIM: 
 To create the solid model from given drawing and section the solid model
@@ -11,37 +11,26 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
 
-![image](https://user-images.githubusercontent.com/113594316/198826239-a3d6ffd5-d409-46b0-ba88-3312e89e9834.png)
+1. Create a new design. Open Autodesk Fusion 360, start a new design, and choose Create Sketch. Select the XY plane as the sketch plane.
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+2. Sketch the cup’s circular walls. Select Circle → Center Diameter Circle and draw two circles with the same center. The larger circle sets the cup’s outer boundary, and the smaller circle sets its inner boundary. Use Sketch Dimension to enter the required diameters.
 
-![image](https://user-images.githubusercontent.com/113594316/198826244-f377f387-16af-4f89-a57d-1808083ce178.png)
+3. Extrude the cup body. Click Finish Sketch, select the circular profile, and choose Solid → Create → Extrude. Enter the cup’s required height to create the cylindrical body.
 
-5.	Use inspect feature to measure the dimensions of sketch.
+4. Hollow the cup. Choose Modify → Shell and select the top face to remove it. Enter the required wall thickness. This creates a hollow cup with a closed bottom. Use Trim on any extra sketch lines if needed before finishing sketches.
 
-![image](https://user-images.githubusercontent.com/113594316/198826250-0e2f4985-18d7-4a07-8b1e-9c9fab11ea41.png)
+5. Create and attach the handle. Start a sketch on a vertical plane or suitable side face. Draw the handle profile shown in the reference, using arcs or connected lines. Finish the sketch, select the handle profile, and use Extrude to give it thickness. Set the operation to Join so the handle connects to the cup.
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198826257-ccfcfd0c-040a-459e-bb9f-93c375f9177f.png)
-
-7.Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198826270-d55912b8-0a02-4b36-acb2-02e9b4b328fd.png)
-
- 8.Use revolve option to convert 2D to 3D.
+6. Check dimensions and save. Inspect the cup and handle from several angles. Confirm the opening, wall thickness, height, and handle dimensions match the assignment. Save the completed 3D model.
+## SKETCHES
+<img width="771" height="650" alt="Screenshot 2026-11-30 210032" src="https://github.com/user-attachments/assets/43bcc42f-3c12-4dbb-9fbb-6377e5639569" />
  
- ![image](https://user-images.githubusercontent.com/113594316/198826282-7a4844a8-0cb2-4573-8940-9a60356b7d04.png)
-
-## INPUT:
-
-![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
-
 ## OUTPUT:
+<img width="878" height="731" alt="Screenshot 2026-11-30 210050" src="https://github.com/user-attachments/assets/8921aa22-d568-4e3c-a4fd-1cd9c1182baa" />
+
+<img width="1104" height="758" alt="Screenshot 2026-12-06 173536" src="https://github.com/user-attachments/assets/d5eeac05-0ab4-41dc-af6a-07543bc3090e" />
+
 
 
 ## RESULT:
